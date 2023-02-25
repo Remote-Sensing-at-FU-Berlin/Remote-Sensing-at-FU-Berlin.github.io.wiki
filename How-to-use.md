@@ -13,10 +13,9 @@ _Committing directly to the main branch will make your changes visible after few
 
 # Creating a new document or project
 1. **Go to [/docs](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/tree/main/docs)**
-2. **Open your project**
-3. **`Add file > Create new file` or `Add file > Upload files` with the name `your_file.md`**
+2. **To create a new project document, go into the project and `Add file > Create new file` or `Add file > Upload files` with the name `your_file.md`**
 
-_To create a new project directory, name your file_ **`your_project/your_file.md`.**
+_To create a new project directory, name your file_ **`your_project/your_file.md`**.
 
 4. **Go to [mkdocs.yml](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-SensingÜ-at-FU-Berlin.github.io/blob/main/mkdocs.yml) and add your document with this syntax** 
 

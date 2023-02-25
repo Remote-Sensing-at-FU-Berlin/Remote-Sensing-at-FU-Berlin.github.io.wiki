@@ -1,6 +1,10 @@
 # Updating a document
-1. Go to the project repository and change the file
-2. Commit your changes
+1. Go to the [website](https://remote-sensing-at-fu-berlin.github.io) page you want to edit
+2. Click to **pencil icon** on the upper right corner to go to the github page (You need to be logged into github to proceed here)
+3. Click again on the **pencil icon**
+4. Make your changes
+5. 
+
 
 # Creating a new document
 1. Go to the project repository and create a new document

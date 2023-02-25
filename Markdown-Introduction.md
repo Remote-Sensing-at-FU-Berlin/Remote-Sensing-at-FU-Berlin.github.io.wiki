@@ -12,11 +12,28 @@ The number of hashtags before the headings indicate the level. For example, [Hea
 
 **Bold**
 
+_Underscore_ (only on website)
+
+__Double Underscore__ (only on website)
+
+> This is a quote
+
 ```
 *Cursive*
 
 **Bold**
+
+_Underscore_
+
+__Double Underscore__
+
+> This is a quote 
 ```
+
+## More on formating
+
+- [Hightlighting](https://squidfunk.github.io/mkdocs-material/reference/formatting/#highlighting-text)
+
 
 # List
 
@@ -40,60 +57,235 @@ The number of hashtags before the headings indicate the level. For example, [Hea
 2. object 2
 ```
 
+# Tasks
+
+- [x] Lorem ipsum dolor sit amet, consectetur adipiscing elit
+- [ ] Vestibulum convallis sit amet nisi a tincidunt
+    * [x] In hac habitasse platea dictumst
+    * [x] In scelerisque nibh non dolor mollis congue sed et metus
+    * [ ] Praesent sed risus massa
+- [ ] Aenean pretium efficitur erat, donec pharetra, ligula non scelerisque
+
+```
+- [x] Lorem ipsum dolor sit amet, consectetur adipiscing elit
+- [ ] Vestibulum convallis sit amet nisi a tincidunt
+    * [x] In hac habitasse platea dictumst
+    * [x] In scelerisque nibh non dolor mollis congue sed et metus
+    * [ ] Praesent sed risus massa
+- [ ] Aenean pretium efficitur erat, donec pharetra, ligula non scelerisque
+```
+
+
+# Horizontal rules
+* * *
+
+***
+
+*****
+
+- - -
+
+---------------------------------------
+
+```
+* * *
+
+***
+
+*****
+
+- - -
+
+---------------------------------------
+```
+
 # Code
 
-This is inline `code`
+## Inline code
 
-This is a general code block
+This is a inline `code`
+
+## General code block
+
+This is a general code block, which will not highlight the language specific syntax. Each code chunk will appear as a separate paragraph.
 
 ```
 file.md
 ```
 
-This is an R code block.
+## R code block
 
-```R
+_Note that the following code block is only supported on the website, so github does not display it correctly_
+
+```r
 install.packages ("terra")
 library (terra)
 plot(NDVI)
 ```
 
-Each code chunk will appear later in the HTML as a separate paragraph.
+## Python code block
 
-```r
-setwd("C:\\Path\\to\\your\\directory")
+```py
+print("Hello, world!")
 ```
 
-# Quotes
-This is what a quote looks like, the second quote also has the font size set smaller. 
+## JavaScript code block
 
-> This is a quote in normal font size. 
+```js
+var image = ee.Image('LANDSAT/LC08/C01/T1_TOA/LC08_044034_20140318');
+```
+
+## Diagramm code block
+
+``` mermaid
+graph LR
+  A[Start] --> B{Error?};
+  B -->|Yes| C[Hmm...];
+  C --> D[Debug];
+  D --> B;
+  B ---->|No| E[Yay!];
+```
+
+More on that [here](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage).
+
+## More on languages
+ 
+[here](https://pygments.org/docs/lexers/#lexers-for-the-r-s-languages)
+
+## More on formatting code blocks
+
+- [Annotations](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-a-title)
+- [Titles](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-annotations) 
+- [Line numbers](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-line-numbers)
+- [Line hightlighting](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#highlighting-specific-lines)
+- [Grouping](https://squidfunk.github.io/mkdocs-material/reference/content-tabs/#grouping-code-blocks)
+
+# Tables
+
+## Left alignment
+| Method    | Description     |
+|:----------|:----------------|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+
+
+```
+| Method    | Description     |
+|:----------|:----------------|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+```
+
+## Right alignment
+| Method    | Description     |
+|----------:|----------------:|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+
+
+```
+| Method    | Description     |
+|----------:|----------------:|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+```
+
+## Center alignment
+| Method    | Description     |
+|:---------:|:---------------:|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+
+
+```
+| Method    | Description     |
+|:---------:|:---------------:|
+| GET       | Fetch resource  |
+| PUT       | Update resource |
+| DELETE    | Delete resource |
+```
+
+
 
 # Links
 
-This is a [link](https://remote-sensing-at-fu-berlin.github.io/arcgispro-tutorials/bildinterpretation_mit_google_earth/). The part in the square brackets is the display name and the part in the round brackets is the https link.
+This is a [link](https://remote-sensing-at-fu-berlin.github.io). The part in the square brackets is the display name and the part in the round brackets is the https link.
+
+```
+[link](https://remote-sensing-at-fu-berlin.github.io)
+```
+
+You can also link to different files. For this you need to link to the relative path. If the file is in the same project the name of the file is enough.
+
+```
+[Look here](your_file.md)
+```
+
+In a different project it would look like this:
+
+```
+[Look here](docs/another_project/your_file.md)
+```
 
 # Images
-Here I include an image that is in the "assets" folder. If I save the images in another folder, you have to specify the relative path accordingly.
+Here I include an image that is in the "assets" folder. If I save the images in another folder, you have to specify the relative path accordingly. Note the exlamation mark
 
 ![](docs/assets/logo.png)
 
+```
+![](docs/assets/logo.png)
+```
+
+## More on images
+
+- [Alignment](https://squidfunk.github.io/mkdocs-material/reference/images/#usage)
+
 # Formulas
-Formulas can either be inserted as images or you can use the latex formatting:
+Formulas can either be inserted as images or you can use the latex syntax:
 
-Equation in a line $A = \pi*r^{2}$   
+Equation in a line with one $ sign: $A = \pi*r^{2}$  
 
-Equation in a separate line: 
+```
+$A = \pi*r^{2}$  
+``` 
+
+Equation in a separate line with two $$ signs: 
 
 $$E = mc^{2}$$ 
 
+```
+$$E = mc^{2}$$ 
+```
+
+# Footnotes
+
+## In the text
+
+```
+Lorem ipsum[^1] dolor sit amet, consectetur adipiscing elit.[^2]
+```
+## In the footer
+
+```
+[^1]: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+```
+
+
+
+
 # Other
 
-When you are satisfied, "commit" your changes. This will be updated automatically on the website. Here are some references.
+- [Tooltips](https://squidfunk.github.io/mkdocs-material/reference/tooltips/#usage)
+- [Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#usage)
 
-- [Markdown](https://www.markdownguide.org/cheat-sheet/)
-- [Advanced Markdown for the website](https://squidfunk.github.io/mkdocs-material/reference/)
-
+# References
+- [Simple Markdown](https://www.markdownguide.org/cheat-sheet/)
+- [Extended Markdown](https://squidfunk.github.io/mkdocs-material/reference/)
 - [Latex Cheatsheet](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/write-your-paper/amsmath-latex-cheatsheet/)
 - [Official documentation](https://www.latex-project.org/help/documentation/usrguide.pdf)
 

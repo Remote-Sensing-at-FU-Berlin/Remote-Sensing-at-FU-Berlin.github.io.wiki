@@ -1,5 +1,5 @@
 # Updating a document
-1. **Go the [page](https://remote-sensing-at-fu-berlin.github.io) you want to edit**
+1. **Go to the [page](https://remote-sensing-at-fu-berlin.github.io) you want to edit**
 2. **Click on the `pencil icon` on the upper right corner to go to the github page** 
 
 _You need to be logged into github to proceed here._

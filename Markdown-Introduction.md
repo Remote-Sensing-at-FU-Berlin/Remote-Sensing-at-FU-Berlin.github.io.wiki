@@ -1,11 +1,22 @@
 # Headings
-The number of hashtags before the headings indicate the level. For example, "Headings" is a level 1 heading, "Unordered List" is a level 2 heading.
+The number of hashtags before the headings indicate the level. For example, [Headings](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction/_edit#headings) is a level 1 heading, [Unordered list](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction/_edit#unordered-list) is a level 2 heading.
+
+```
+# Heading 1
+## Heading 2
+```
 
 # Formatting
 
 *Cursive*
 
 **Bold**
+
+```
+*Cursive*
+
+**Bold**
+```
 
 # List
 
@@ -14,18 +25,39 @@ The number of hashtags before the headings indicate the level. For example, "Hea
 - Object 1
 - Object 2
 
+```
+- Object 1
+- Object 2
+```
+
 ## Ordered list
 
 1. object 1
 2. object 2
 
-# Code block
-This is an R code chunk. You can also execute this in R-Studio. Just click the arrow in the upper right corner.
-
-```r
-y= 2+2
-y
 ```
+1. object 1
+2. object 2
+```
+
+# Code
+
+This is inline `code`
+
+This is a general code block
+
+```
+file.md
+```
+
+This is an R code block.
+
+```R
+install.packages ("terra")
+library (terra)
+plot(NDVI)
+```
+
 Each code chunk will appear later in the HTML as a separate paragraph.
 
 ```r

@@ -5,7 +5,7 @@
 _You need to be logged into github to proceed here._
 
 3. **Click again on the `pencil icon`**
-4. **Make your changes, more information to the syntax [here](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction)**
+4. **Make your changes, more information on the syntax [here](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction)**
 5. **When you're happy with your changes, save by clicking `Commit changes`** 
 
 _Committing directly to the main branch will make your changes visible after few minutes. If you want to save your work but aren't ready to make it visible, you can select Create a new branch for this commit and start a pull request._

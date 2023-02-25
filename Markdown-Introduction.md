@@ -77,26 +77,11 @@ __Double Underscore__
 
 
 # Horizontal rules
-* * *
 
-***
-
-*****
-
-- - -
-
----------------------------------------
+---
 
 ```
-* * *
-
-***
-
-*****
-
-- - -
-
----------------------------------------
+---
 ```
 
 # Code
@@ -146,7 +131,7 @@ graph LR
   B ---->|No| E[Yay!];
 ```
 
-More on that [here](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage).
+More on diagramms [here](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage).
 
 ## More on languages
  

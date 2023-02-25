@@ -131,14 +131,10 @@ graph LR
   B ---->|No| E[Yay!];
 ```
 
-More on diagramms [here](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage).
-
-## More on languages
- 
-[here](https://pygments.org/docs/lexers/#lexers-for-the-r-s-languages)
-
 ## More on formatting code blocks
 
+- [Languages](https://pygments.org/docs/lexers/#lexers-for-the-r-s-languages)
+- [Diagramms](https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage).
 - [Annotations](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-a-title)
 - [Titles](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-annotations) 
 - [Line numbers](https://squidfunk.github.io/mkdocs-material/reference/code-blocks/#adding-line-numbers)
@@ -194,8 +190,6 @@ More on diagramms [here](https://squidfunk.github.io/mkdocs-material/reference/d
 | PUT       | Update resource |
 | DELETE    | Delete resource |
 ```
-
-
 
 # Links
 
@@ -259,9 +253,6 @@ Lorem ipsum[^1] dolor sit amet, consectetur adipiscing elit.[^2]
 ```
 [^1]: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ```
-
-
-
 
 # Other
 

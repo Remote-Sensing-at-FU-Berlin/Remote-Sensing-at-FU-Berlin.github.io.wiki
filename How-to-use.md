@@ -1,20 +1,30 @@
 # Updating a document
-1. Go to the [website](https://remote-sensing-at-fu-berlin.github.io) page you want to edit
-2. Click to **pencil icon** on the upper right corner to go to the github page (You need to be logged into github to proceed here)
-3. Click again on the **pencil icon**
-4. Make your changes
-5. Follow these [steps](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github#saving-your-work), for commiting your work
+1. **Go the [page](https://remote-sensing-at-fu-berlin.github.io) you want to edit**
+2. **Click on the `pencil icon` on the upper right corner to go to the github page** 
+
+_You need to be logged into github to proceed here._
+
+3. **Click again on the `pencil icon`**
+4. **When you're happy with your changes, save by clicking `Commit changes`.** 
+
+_Committing directly to the main branch will make your changes visible after few minutes. If you want to save your work but aren't ready to make it visible, you can select Create a new branch for this commit and start a pull request._
 
 
-# Creating a new document
-1. Go to the project repository and create a new document
-3. Go to [mkdocs.yml](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/blob/main/mkdocs.yml) and add your document with this syntax (usually, you just need to add the last line)
+# Creating a new document or project
+1. **Go to [/docs](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/tree/main/docs)**
+2. **Open your project**
+3. **`Add file > Create new file` or `Add file > Upload files` with the name `your_file.md`**
+
+_To create a new project directory, name your file_ **`your_project/your_file.md`**
+
+4. **Go to [mkdocs.yml](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-SensingÜ-at-FU-Berlin.github.io/blob/main/mkdocs.yml) and add your document with this syntax** 
+
+_usually, you just need to add the last line to the existing document tree_
 
 ```yml
 nav:
     
-    - Project:
-        - Subproject:
-            - Document name: ./projectrepository/file_name.md
+    - Your project:
+            - Your document: ./your_project/your_file.md
 ```
-3. Commit your changes
+5. **Commit your changes**

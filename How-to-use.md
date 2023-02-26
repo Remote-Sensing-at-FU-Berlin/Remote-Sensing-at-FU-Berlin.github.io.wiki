@@ -10,6 +10,7 @@ _You need to be logged into github to proceed here._
 
 _Committing directly to the main branch will make your changes visible after few minutes. If you want to save your work but aren't ready to make it visible, you can select Create a new branch for this commit and start a pull request._
 
+_More on that [here](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)_
 
 # Creating a new document or project
 1. **Go to [/docs](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/tree/main/docs)**

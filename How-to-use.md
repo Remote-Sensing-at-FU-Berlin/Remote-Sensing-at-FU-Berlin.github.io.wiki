@@ -29,6 +29,7 @@ nav:
 ```
 5. **Commit your changes**
 
+_More on that [here](https://www.mkdocs.org/user-guide/writing-your-docs/#configure-pages-and-navigation)_
 
 # References
 

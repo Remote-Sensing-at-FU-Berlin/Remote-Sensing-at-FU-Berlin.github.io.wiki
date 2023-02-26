@@ -28,3 +28,9 @@ nav:
             - Your document: ./your_project/your_file.md
 ```
 5. **Commit your changes**
+
+
+# References
+
+- [Mkdocs](https://www.mkdocs.org/user-guide/)
+- [Theme (Material for Mkdocs)](https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/)

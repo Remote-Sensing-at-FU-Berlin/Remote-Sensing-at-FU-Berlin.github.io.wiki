@@ -34,3 +34,4 @@ nav:
 
 - [Mkdocs](https://www.mkdocs.org/user-guide/)
 - [Theme (Material for Mkdocs)](https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/)
+- [Github Pages](https://docs.github.com/en/pages)

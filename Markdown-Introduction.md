@@ -260,9 +260,15 @@ Lorem ipsum[^1] dolor sit amet, consectetur adipiscing elit.[^2]
 - [Admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#usage)
 
 # References
+
+## Markdown
 - [Simple Markdown](https://www.markdownguide.org/cheat-sheet/)
 - [Extended Markdown](https://squidfunk.github.io/mkdocs-material/reference/)
 - [Latex Cheatsheet](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/write-your-paper/amsmath-latex-cheatsheet/)
 - [Official documentation](https://www.latex-project.org/help/documentation/usrguide.pdf)
+
+## Mkdocs (Website tool)
+- [Mkdocs](https://www.mkdocs.org/user-guide/)
+- [Theme (Material for Mkdocs)](https://squidfunk.github.io/mkdocs-material/setup/changing-the-colors/)
 
 Have fun!

@@ -1,4 +1,4 @@
-**Edit this Wiki page to see the syntax.**
+**[Edit](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown/_edit) this Wiki page to see the syntax.**
 
 # Headings
 The number of hashtags before the headings indicate the level. For example, [Headings](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown#headings) is a level 1 heading, [Unordered list](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown#unordered-list) is a level 2 heading.

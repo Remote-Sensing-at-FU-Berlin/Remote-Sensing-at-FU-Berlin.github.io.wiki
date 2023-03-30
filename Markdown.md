@@ -92,7 +92,7 @@ This is a inline `code`
 
 ## General code block
 
-This is a general code block, which will not highlight the language specific syntax. Each code chunk will appear as a separate paragraph.
+Edit this Wiki page to see the syntax.
 
 ```
 file.md

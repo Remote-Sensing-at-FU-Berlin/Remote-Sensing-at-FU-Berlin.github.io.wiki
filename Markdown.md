@@ -1,3 +1,5 @@
+**Edit this Wiki page to see the syntax.**
+
 # Headings
 The number of hashtags before the headings indicate the level. For example, [Headings](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction/_edit#headings) is a level 1 heading, [Unordered list](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction/_edit#unordered-list) is a level 2 heading.
 
@@ -92,7 +94,7 @@ This is a inline `code`
 
 ## General code block
 
-Edit this Wiki page to see the syntax.
+
 
 ```
 file.md

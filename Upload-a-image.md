@@ -8,7 +8,7 @@ Go to the right project inside [/docs](https://github.com/Remote-Sensing-at-FU-B
 For example [/docs/gis](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/tree/main/docs/gis)
 ![](https://ams03pap001files.storage.live.com/y4mnUXVfFnHeSjiOtiKdOdsDAdcNySNwqf_Kjq6NYX9t2GqYy0wDN9wLKLpmFNMerGGZjnbnxi6tSYIzwuYrbyubxNTN1RuSRmNW7pqxlpaxNXC7hwXVXE6I2FxhLfq5nmN6Mf4LBEB_CQpIBcVPoj4fe6mifu18aCr8uTKUX82I0jWEXOqnVRRUj4_bpkMEnwa?width=1676&height=521&cropmode=none)
 
-# Upload a mew document 
+# Upload a new image 
 
 **To upload a new image, go into the assets folder and `Add file > Upload files` and choose your file**. If there is not a assets folder upload a folder named assets with your images.
 

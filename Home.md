@@ -25,10 +25,9 @@ Learn how to upload documents and images, as well as how to download documents f
 
 > **Important Note:** Before uploading a document or image, please check if a similar file has already been uploaded to the platform. Always verify the existence of similar files first!
 
-- [Upload a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/5.-Upload-a-document)
-- [Upload a image](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/6.-Upload-a-image)
-- [Download a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/7.-Download-a-document)
-
+- [Download a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/5.-Download-a-document)
+- [Upload a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/6.-Upload-a-document)
+- [Upload a image](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/7.-Upload-a-image)
 
 # Other
 

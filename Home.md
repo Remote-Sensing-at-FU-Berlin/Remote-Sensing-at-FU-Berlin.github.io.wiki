@@ -32,7 +32,7 @@ Learn how to upload documents and images, as well as how to download documents f
 
 # Other
 
-Additional tools to help you with your work:
+Additional guides to help you with your work:
 
 - [Convert R Markdown to regular Markdown](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Convert-R-Markdown-to-regular-Markdown)
 - [Working with the repository](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/blob/main/README.md)

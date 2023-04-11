@@ -1,5 +1,7 @@
 This website uses regular Markdown. If you are using R Markdown use this terminal commands in RStudio to export it to regular Markdown.
 
+>**Important Note:** If images and plots are attached to the R Markdown, these need to be added also to the website to display correctly. Follow this [tutorial]().
+
 # Preperation
 Set your working directory to the parent directory of your .Rmd file.
 

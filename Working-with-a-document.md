@@ -1,5 +1,3 @@
->**Important Note:** You need to be logged into github and be authorized for the repository to proceed here.
-
 # Navigation
 **Go to the [page](https://remote-sensing-at-fu-berlin.github.io) you want to edit**
 

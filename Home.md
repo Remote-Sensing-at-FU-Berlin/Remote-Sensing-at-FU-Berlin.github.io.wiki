@@ -27,7 +27,7 @@ Learn how to upload documents and images, as well as how to download documents f
 
 - [Upload a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/5.-Upload-a-document)
 - [Upload a image](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/6.-Upload-a-image)
-- [Download a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/7.-Export-documents)
+- [Download a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/7.-Download-a-documenta)
 
 
 # Other

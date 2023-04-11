@@ -10,7 +10,7 @@ For example [/docs/gis](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Se
 
 # Create a mew document 
 
-**To create a new document, go into the project and `Add file > Create new file` or `Add file > Upload files` with the name `your_file.md`**
+**To create a new document, go into the project and `Add file > Create new file` with the name `your_file.md`**
 
 ![](https://ams03pap001files.storage.live.com/y4mV-c9NP0YzfZWxuLcvsLhWLRAxYzxfTmGLJWYZeWCBa1tENa616H5nroO4MdN34AXC9jYWn5EkxYyILmdZrwv1_c1KPoSIySIFg7LmYFflkYs8-5WnzNSmSG19IIS9zBPA0BhJa44oeDjXvJioO664hL8Jbu6xjXTIL4idVKHUyOxO1zIlvuNcZ6mpwv5on9f?width=448&height=180&cropmode=none)
 

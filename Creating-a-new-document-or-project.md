@@ -13,6 +13,5 @@ nav:
     - Your project:
             - Your document: ./your_project/your_file.md
 ```
-5. **Commit your changes**
-
 _More on that [here](https://www.mkdocs.org/user-guide/writing-your-docs/#configure-pages-and-navigation)_
+

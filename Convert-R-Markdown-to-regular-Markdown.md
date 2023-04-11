@@ -1,7 +1,35 @@
-Run the following command to convert the R Markdown file to a regular Markdown file:
+This website uses regular Markdown. If you are using R Markdown use this terminal commands in RStudio to export it to regular Markdown.
+
+# Preperation
+Set your working directory to the parent directory of your .Rmd file.
 
 ```r
-render("path/to/your/input.Rmd", output_format = "md_document", output_file = "path/to/your/output.md")
+setwd("path/to/your_file/")
 ```
 
-Replace path/to/your/input.Rmd with the path to your R Markdown file, and path/to/your/output.md with the desired output path for the regular Markdown file.
+Ensure the R Markdown package is installed.
+
+```r
+install.packages("rmarkdown")
+```
+
+Load the rmarkdown package into your R session.
+
+```r
+library(rmarkdown)
+```
+
+# Export
+
+Run the following command to convert your R Markdown file to a regular Markdown file:
+
+```r
+render("input.Rmd", output_format = "md_document", output_file = "output.md")
+```
+
+> Replace with your file names.
+
+# Verify the conversion
+
+Open the folder where you saved the converted Markdown file. Open the .md file with a text editor or a Markdown editor to verify that the conversion was successful.
+

@@ -37,5 +37,5 @@ Open the folder where you saved the converted Markdown file. Open the .md file w
 
 # Upload
 
-For uploading your file follow this [tutorial](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Upload-a-document).
+For uploading your file follow this [tutorial](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/6.-Upload-a-document).
 

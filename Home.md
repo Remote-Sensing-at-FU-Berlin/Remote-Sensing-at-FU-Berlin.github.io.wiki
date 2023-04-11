@@ -10,6 +10,8 @@ Usually you only need these tutorials:
 
 # Document upload
 
+Uploading files, can be necessary if you are working localy or want to add images to your document
+
 - [Upload a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Upload-a-document)
 - [Upload a image]()
 

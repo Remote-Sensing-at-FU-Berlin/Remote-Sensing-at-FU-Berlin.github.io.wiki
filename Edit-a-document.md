@@ -118,13 +118,24 @@ You can also link to different files. For this you need to link to the relative 
 It would look like this: [Look here](docs/another_project/your_file.md)
 
 # Images
+
+## Image links
+
 You can link to a image from the internet like this:
 
 ![](https://www.fu-berlin.de/en/sites/fubest/_inhaltselemente_rd/slideshow/_bilder/FU-Berlin.jpg?width=1000)
 
-For displaying Image files you need to add them in the "assets" folder of your project. You have to specify the relative path accordingly. Follow this [tutorial]().
+## Image files
 
-![](docs/assets/logo.png)
+For displaying image files you need to add them in the "assets" folder of your project. For this follow this [tutorial](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Upload-a-image).
+
+To link to the image you need to specify the relativ path like this:
+
+> Make sure your images are named uniquely so you dont overwrite existing files.
+
+```
+![](docs/assets/image.png)
+```
 
 # Formulas
 Formulas can either be inserted as images or you can use the latex syntax:

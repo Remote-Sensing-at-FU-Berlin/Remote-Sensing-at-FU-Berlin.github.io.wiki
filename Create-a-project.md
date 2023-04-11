@@ -4,7 +4,7 @@ Go to [/docs](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-F
 ---
 
 # Create a project
-**To create a new project, go into the project and `Add file > Create new file` with the name `your_project/your_file.md`**
+**To create a new project click `Add file > Create new file` with the name `your_project/your_file.md`**
 
 ![](https://ams03pap001files.storage.live.com/y4mV-c9NP0YzfZWxuLcvsLhWLRAxYzxfTmGLJWYZeWCBa1tENa616H5nroO4MdN34AXC9jYWn5EkxYyILmdZrwv1_c1KPoSIySIFg7LmYFflkYs8-5WnzNSmSG19IIS9zBPA0BhJa44oeDjXvJioO664hL8Jbu6xjXTIL4idVKHUyOxO1zIlvuNcZ6mpwv5on9f?width=448&height=180&cropmode=none)
 

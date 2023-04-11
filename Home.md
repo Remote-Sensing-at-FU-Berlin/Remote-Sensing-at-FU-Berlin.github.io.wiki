@@ -7,7 +7,7 @@ Welcome to the Remote-Sensing-at-FU-Berlin.github.io wiki! This wiki contains es
 
 Learn the basics of writing in Markdown format and how to create well-structured, easy-to-read documents:
 
-- [Write a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Write-a-document)
+- [Write a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/1.-Write-a-document)
 
 # Working with the Github user interface
 

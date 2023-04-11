@@ -5,7 +5,7 @@ Welcome to the Remote-Sensing-at-FU-Berlin.github.io wiki! This wiki contains es
 Usually you only need these tutorials:
 
 - [Working with a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Updating-a-document)
-- [Edit a document]()
+- [Edit a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Edit-a-document)
 
 # Document creation
 Creating content is only necessary if the project or the documents arent created yet. This tutorials guide you trough it:

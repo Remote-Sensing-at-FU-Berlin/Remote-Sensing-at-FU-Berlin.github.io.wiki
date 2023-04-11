@@ -17,7 +17,7 @@ Creating content is only necessary if the project or the documents arent created
 
 # Other
 
-- [Export documents]()
+- [Export documents](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Export-documents)
 - [Transform RMarkdown to regular Markdown]()
 
 

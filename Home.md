@@ -2,11 +2,10 @@ Welcome to the Remote-Sensing-at-FU-Berlin.github.io wiki! This wiki contains es
 
 # Regular updates or modifications
 - [Updating a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Updating-a-document)
+- [Formatting and structuring your documents](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Formatting-and-structuring-your-documents)
 
 # Creating content
 - [Creating a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Creating-a-document)
 - [Creating a project](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Creating-a-project)
 
-# Formatting and structuring your documents
-- [Markdown syntax](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-syntax)
 

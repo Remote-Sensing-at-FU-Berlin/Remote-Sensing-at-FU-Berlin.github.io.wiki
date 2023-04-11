@@ -3,7 +3,7 @@
 # Navigation
 **Go to the [page](https://remote-sensing-at-fu-berlin.github.io) you want to edit**
 
-# Editing
+# Open the editor
 
 **Click on the `pencil icon` on the upper right corner to go to the github page** 
 
@@ -15,7 +15,7 @@
 
 # Make your changes
 
-More information on the syntax [here](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Markdown-Introduction)
+More information on how to edit a document [here](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Edit-a-document).
 
 # Commit
 

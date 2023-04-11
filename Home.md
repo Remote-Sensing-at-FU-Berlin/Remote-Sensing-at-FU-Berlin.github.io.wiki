@@ -2,7 +2,7 @@ Welcome to the Remote-Sensing-at-FU-Berlin.github.io wiki! This wiki contains es
 
 >**Important Note:** You need to be logged into github and be authorized for the repository to proceed here.
 
-# Document editing (Start here)
+# Start here
 Usually you only need these tutorials:
 
 - [Working with a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Working-with-a-document)

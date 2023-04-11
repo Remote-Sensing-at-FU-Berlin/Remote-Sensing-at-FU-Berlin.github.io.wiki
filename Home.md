@@ -9,7 +9,7 @@ Usually you only need these tutorials:
 - [Edit a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Edit-a-document)
 
 # Document creation
-Creating content is only necessary if the project or the documents arent created yet. This tutorials guide you trough it:
+Creating content is only necessary if the project or the documents arent created yet. These tutorials guide you trough it:
 
 - [Creat a document](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Create-a-document)
 - [Creat a project](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Create-a-project)

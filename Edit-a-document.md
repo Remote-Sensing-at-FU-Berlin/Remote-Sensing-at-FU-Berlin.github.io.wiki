@@ -134,7 +134,7 @@ To link to the image you need to specify the relativ path like this:
 > Make sure your images are named uniquely so you dont overwrite existing files.
 
 ```
-![](docs/assets/image.png)
+![](docs/gis/assets/image.png)
 ```
 
 # Formulas

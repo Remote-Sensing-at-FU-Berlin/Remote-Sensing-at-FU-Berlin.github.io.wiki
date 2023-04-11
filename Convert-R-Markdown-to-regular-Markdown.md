@@ -35,3 +35,7 @@ render("input.Rmd", output_format = "md_document", output_file = "output.md")
 
 Open the folder where you saved the converted Markdown file. Open the .md file with a text editor or a Markdown editor to verify that the conversion was successful.
 
+# Upload
+
+For uploading your file follow this [tutorial](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Upload-a-document).
+

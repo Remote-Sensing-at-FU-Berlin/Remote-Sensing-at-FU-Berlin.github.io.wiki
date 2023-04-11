@@ -25,7 +25,7 @@ Creating content is only necessary if the project or the documents arent created
 
 - [Export documents](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Export-documents)
 - [Convert R Markdown to regular Markdown](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/wiki/Convert-R-Markdown-to-regular-Markdown)
-- [For experienced users](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/blob/main/README.md)
+- [Website changes](https://github.com/Remote-Sensing-at-FU-Berlin/Remote-Sensing-at-FU-Berlin.github.io/blob/main/README.md)
 
 
 

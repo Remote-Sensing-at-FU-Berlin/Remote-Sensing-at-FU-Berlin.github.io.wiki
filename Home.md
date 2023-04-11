@@ -1,5 +1,6 @@
 Welcome to the Remote-Sensing-at-FU-Berlin.github.io wiki! This wiki contains essential guides and tutorials to help you get started with creating and managing documents and projects on our website.
 
+>**Important Note:** You need to be logged into github and be authorized for the repository to proceed here.
 
 # Document editing
 Usually you only need these tutorials:
